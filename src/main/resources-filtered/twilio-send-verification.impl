@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<implementation:connectorImplementation xmlns:implementation="http://www.bonitasoft.org/ns/connector/implementation/6.0">
+  <implementationId>${twilio-send-verification.impl.id}</implementationId>
+  <implementationVersion>${twilio-send-verification.impl.version}</implementationVersion>
+  <definitionId>${twilio-send-verification.def.id}</definitionId>
+  <definitionVersion>${twilio-send-verification.def.version}</definitionVersion>
+  <implementationClassname>${twilio-send-verification.main-class}</implementationClassname>
+  <hasSources>false</hasSources>
+  <description>Twilio Send Verification connector implementation</description>
+
+<!-- retrieved from the pom.xml at build time -->
+${connector-dependencies}
+
+</implementation:connectorImplementation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<implementation:connectorImplementation xmlns:implementation="http://www.bonitasoft.org/ns/connector/implementation/6.0">
+  <implementationId>${twilio-get-message-status.impl.id}</implementationId>
+  <implementationVersion>${twilio-get-message-status.impl.version}</implementationVersion>
+  <definitionId>${twilio-get-message-status.def.id}</definitionId>
+  <definitionVersion>${twilio-get-message-status.def.version}</definitionVersion>
+  <implementationClassname>${twilio-get-message-status.main-class}</implementationClassname>
+  <hasSources>false</hasSources>
+  <description>Twilio Get Message Status connector implementation</description>
+
+<!-- retrieved from the pom.xml at build time -->
+${connector-dependencies}
+
+</implementation:connectorImplementation>

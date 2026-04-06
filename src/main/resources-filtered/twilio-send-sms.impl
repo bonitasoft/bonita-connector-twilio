@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<implementation:connectorImplementation xmlns:implementation="http://www.bonitasoft.org/ns/connector/implementation/6.0">
+  <implementationId>${twilio-send-sms.impl.id}</implementationId>
+  <implementationVersion>${twilio-send-sms.impl.version}</implementationVersion>
+  <definitionId>${twilio-send-sms.def.id}</definitionId>
+  <definitionVersion>${twilio-send-sms.def.version}</definitionVersion>
+  <implementationClassname>${twilio-send-sms.main-class}</implementationClassname>
+  <hasSources>false</hasSources>
+  <description>Twilio Send SMS connector implementation</description>
+
+<!-- retrieved from the pom.xml at build time -->
+${connector-dependencies}
+
+</implementation:connectorImplementation>
