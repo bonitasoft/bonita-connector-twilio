@@ -107,7 +107,7 @@
 		<jacoco-maven-plugin.version>0.8.11</jacoco-maven-plugin.version>
 		<maven-source-plugin.version>3.3.0</maven-source-plugin.version>
 		<maven-javadoc-plugin.version>3.7.0</maven-javadoc-plugin.version>
-		<central-maven-plugin.version>0.8.0</central-maven-plugin.version>
+		<central-maven-plugin.version>0.10.0</central-maven-plugin.version>
 	</properties>
 
 	<dependencies>
